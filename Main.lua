@@ -4,7 +4,6 @@ local UserInputService = game:GetService("UserInputService")
 
 local player = Players.LocalPlayer
 
--- ================== SETTINGS ==================
 local winX = 974.11
 local winY = 310.96
 local winZ = 1632.44
@@ -13,7 +12,6 @@ local waitInZone = 4.0
 local waitAfterClaim = 2.0
 local waitBetween = 4.0
 local teleportHeight = 6
--- =============================================
 
 local ScreenGui = Instance.new("ScreenGui")
 ScreenGui.ResetOnSpawn = false
@@ -30,7 +28,6 @@ local UICorner = Instance.new("UICorner")
 UICorner.CornerRadius = UDim.new(0, 12)
 UICorner.Parent = Frame
 
--- Draggable
 local dragging = false
 Frame.InputBegan:Connect(function(input)
 	if input.UserInputType == Enum.UserInputType.MouseButton1 then
@@ -51,7 +48,6 @@ UserInputService.InputEnded:Connect(function(input)
 	if input.UserInputType == Enum.UserInputType.MouseButton1 then dragging = false end
 end)
 
--- Title
 local Title = Instance.new("TextLabel")
 Title.Size = UDim2.new(1, 0, 0, 50)
 Title.BackgroundColor3 = Color3.fromRGB(0, 120, 70)
@@ -61,7 +57,6 @@ Title.TextScaled = true
 Title.Font = Enum.Font.GothamBold
 Title.Parent = Frame
 
--- Close
 local CloseBtn = Instance.new("TextButton")
 CloseBtn.Size = UDim2.new(0, 45, 0, 45)
 CloseBtn.Position = UDim2.new(1, -50, 0, 5)
@@ -72,7 +67,6 @@ CloseBtn.TextScaled = true
 CloseBtn.Parent = Frame
 CloseBtn.MouseButton1Click:Connect(function() ScreenGui:Destroy() end)
 
--- Button
 local AutoBtn = Instance.new("TextButton")
 AutoBtn.Size = UDim2.new(0.85, 0, 0, 80)
 AutoBtn.Position = UDim2.new(0.075, 0, 0, 70)
@@ -83,7 +77,6 @@ AutoBtn.TextScaled = true
 AutoBtn.Font = Enum.Font.GothamBold
 AutoBtn.Parent = Frame
 
--- Status
 local Status = Instance.new("TextLabel")
 Status.Size = UDim2.new(0.85, 0, 0, 70)
 Status.Position = UDim2.new(0.075, 0, 0, 170)
